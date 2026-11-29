@@ -120,7 +120,7 @@ Se definió la zona de autenticación indicando el Realm en mayúsculas y apunta
     corp.cesartraining.com = CORP.CESARTRAINING.COM
 ```
 
-#### B. Servicio de Servicios de Seguridad del Sistema (/etc/sssd/sssd.conf)
+#### B. System Security Services Daemon (SSSD) (/etc/sssd/sssd.conf)
 Se configuró SSSD con mapeo de identidades POSIX automático (ldap_id_mapping = True) y deshabilitando el sufijo obligatorio (use_fully_qualified_names = False) para permitir consultas mediante nombres de usuario cortos:
 ```
 [sssd]
