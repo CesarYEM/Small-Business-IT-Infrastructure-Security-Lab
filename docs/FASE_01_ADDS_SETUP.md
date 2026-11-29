@@ -100,7 +100,6 @@ Se configuró el sistema cliente **Ubuntu Linux** para unirse al dominio de Acti
 
 ---
 
-## 3. Configuración Clave de Autenticación e Identidad
 ## 1. Configuración Clave de Autenticación e Identidad
 
 #### A. Protocolo Kerberos (`/etc/krb5.conf`)
@@ -151,14 +150,11 @@ group:          files sss
 shadow:         files sss
 ```
 
-## 4. Evidencia de Verificación y Resolución de Usuarios
 ## 2. Evidencia de Verificación y Resolución de Usuarios
 Prueba de resolución del usuario de Active Directory cmendoza (Carlos Mendoza) asignado al grupo de seguridad GRP_HR_RW:
 
 <img width="1215" height="169" alt="image" src="https://github.com/user-attachments/assets/649c1cc7-0c14-4a81-ac9a-a715b52f3d0e" />
 
-
-## 5. Registro de Solución de Problemas (Troubleshooting Log)
 ## 3. Registro de Solución de Problemas (Troubleshooting Log)
 
 # Error de Autenticación de Máquina (GSSAPI Error: Unspecified GSS failure):
