@@ -43,7 +43,7 @@ $BaseOUName = "CORP_Empresa"
 $BaseOUPath = "OU=$BaseOUName,$DomainDN"
 $CSVPath = "C:\Users\Administrador\Documents\usuarios.csv"
 
-$DefaultPassword = ConvertTo-SecureString "*******" -AsPlainText -Force
+$DefaultPassword = ConvertTo-SecureString "Contraseña inicial para los usuarios" -AsPlainText -Force
 
 # 1. Creacion de OUs
 if (-not (Get-ADOrganizationalUnit -Filter "Name -eq '$BaseOUName'")) {
