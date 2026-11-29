@@ -87,8 +87,6 @@ foreach ($user in$Users) {
 ---
 
 ## Fase 1: Integración del Cliente Linux (Ubuntu) en Active Directory
-## Integración del Cliente Linux (Ubuntu) en Active Directory
-
 En esta fase se configuró el sistema cliente **Ubuntu Linux** para unirse al dominio de Active Directory (`corp.cesartraining.com`), logrando la resolución centralizada de identidades mediante la pila **SSSD**, **Kerberos** y **NSS**.
 Se configuró el sistema cliente **Ubuntu Linux** para unirse al dominio de Active Directory (`corp.cesartraining.com`), logrando la resolución centralizada de identidades mediante la pila **SSSD**, **Kerberos** y **NSS**.
 
