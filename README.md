@@ -1,6 +1,6 @@
 # Active Directory & Linux Integration Lab (SSSD / Kerberos / RBAC)
 
-> **Project Status:** 🟢 **Phase 1 & 2 Complete** (AD DS, RBAC, Linux SSSD/Kerberos, Zero Trust Hardening & SMB Shares) | 🟡 **Phase 3 & 4 Planned** (Backups & Wazuh SIEM)
+> **Project Status:** 🟢 **Phase 1, 2 & 3 Complete** (AD DS, RBAC, Linux SSSD/Kerberos, Zero Trust Hardening & SMB Shares) | 🟡 **Phase 4 Planned**
 
 ---
 
@@ -20,7 +20,7 @@ Un laboratorio práctico que simula la infraestructura tecnológica y las operac
 ## Índice de Documentación
 - [Fase 1: Infraestructura Base & Directorio Activo](./docs/FASE_01_ADDS_SETUP.md)
 - [Fase 2: Servicios de Red, Almacenamiento y GPO](./docs/FASE_02_SERVICES_GPO.md)
-- [Fase 3: Respaldos, Hardening y Monitoreo SIEM](./docs/FASE_03_BACKUP_SIEM.md)
+- [Fase 3: Hardening de Auditoría (GPO) y Despliegue de Wazuh SIEM](./docs/FASE_03_BACKUP_SIEM.md)
 - [Fase 4: Detección de Incidentes y Análisis de Logs](./docs/FASE_04_SOC_DETECTION.md) *(Próximamente)*
 
 ## Escenario
